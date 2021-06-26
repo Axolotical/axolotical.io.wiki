@@ -1,0 +1,2 @@
+Welcome to the axolotical.io wiki!
+SAVE THE ENDANGERED AXOLOTLS/AXOLOTIS!!1!11111!1111!!111
